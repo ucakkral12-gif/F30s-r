@@ -1,0 +1,6 @@
+{
+  "name": "F30 Sürüş",
+  "description": "Beyaz BMW F30 M Sport ile gerçekçi yol tutuş fiziği, 0-100 km/s 7.8 sn, 0-200 km/s 28.4 sn ve 237 km/s maksimum hız simülasyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
